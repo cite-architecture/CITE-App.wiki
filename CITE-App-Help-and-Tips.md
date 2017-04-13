@@ -14,8 +14,8 @@ By visiting that link, you can use the green “Clone or download” button to d
 
 # Browse Texts
 
-…
+[tbd]
 
 # Explore Texts
 
-…
+[tbd]
