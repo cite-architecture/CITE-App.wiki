@@ -72,13 +72,13 @@ If the app is currently showing **more than one (= N)** citable nodes, the **←
 
 The might cause confusion. For example, in the default library, `million.cex`, the URN for the provided text of the Quran is `urn:cts:citedemo:arabic.quran.v1:`. The first citable node is `urn:cts:citedemo:arabic.quran.v1:1.1` (Surah 1, Ayah 1).
 
-If you requested the text defined by `urn:cts:citedemo:arabic.quran.v1:1` (Quran, Surah 1), the app will display all seven *Ayat* of *Surah* 1. 
+If you requested the text defined by `urn:cts:citedemo:arabic.quran.v1:1` (Quran, Surah 1), the app will display all seven Ayat of Surah 1. 
 
-Clicking the **→** button will retrieve `urn:cts:citedemo:arabic.quran.v1:2.1-2.7`, the first seven *Ayat* of *Surah* 2, even though *Surah* 2 contains 286 *Ayat*. 
+Clicking the **→** button will retrieve `urn:cts:citedemo:arabic.quran.v1:2.1-2.7`, the first seven Ayat of Surah 2, even though Surah 2 contains 286 Ayat. 
 
 Navigation tries to present the same number of citable nodes with each click.
 
-To see all of *Surah* 2, simply request it specifically: `urn:cts:citedemo:arabic.quran.v1:2`.
+To see all of Surah 2, simply request it specifically: `urn:cts:citedemo:arabic.quran.v1:2`.
 
 
 # Explore Texts
