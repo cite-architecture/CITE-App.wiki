@@ -34,11 +34,31 @@ According to OHCO2, a *text* consists of a list of **citable nodes**, each ident
 - Once a passage is loaded, the arrow-buttons allow navigation, forward and backwards.
 - Clicking on another text in the **Works in this Corpus** list will clear the display, and enter the URN to the newly selected text’s first citable node to the URN text field. Clicking **Retrieve Passage** will load the new passage of text.
 
+## Seeing More
+
+You can see more than one citable node of a text by manipulating the CTS URN in the text-box on the left, next to the **Retrieve Passage** button.
+
+For example, in the default `million.cex` library, there is a Greek edition of Herodotus. Its first citable node is identified by the URN `urn:cts:greekLit:tlg0016.tlg001.loebgrc:1.0`.
+
+In that URN, `1.0` is the **passage component**.
+
+If `urn:cts:greekLit:tlg0016.tlg001.loebgrc:1.0` is in the URN text-box, and you click **Retrieve Passage**, the app will load the first passage of Herodotus’ *Histories* in Greek.
+
+At that point, clicking the **→** button will load the next citable node, which is `urn:cts:greekLit:tlg0016.tlg001.loebgrc:1.1`.
+
+By editing the URN in the text-box, you can request a **range** of passages that includes the first two citable nodes. That URN looks like this: `urn:cts:greekLit:tlg0016.tlg001.loebgrc:1.0-1.1`.
+
+By virtue of how CTS-URNs work, you can **always drop the right-hand element of the passage-component**. So if you wanted to see all of Book 1 of Herodotus, the URN would be: `urn:cts:greekLit:tlg0016.tlg001.loebgrc:1`.
+
+(Note that displaying very large passages of text may stress the single-page-application version of CITE-App.)
+
 ## Parallel Versions
 
 - When a passage of text is displayed, *if there is another version of that text in the current library* (for example, another edition, or one or more translations), the **See All Versions of Passage** button will become active.
 - Clicking that button will retrieve (after a short pause) *every* version of the text that has citable nodes identified by the *passage component* of the current CTS-URN.
 - Navigation by means of the arrow buttons will produce the previous or next passages *from the originally chosen version of the text*.
+
+
 
 
 # Explore Texts
