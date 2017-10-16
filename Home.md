@@ -12,4 +12,3 @@ The canonical site for CITE libraries in `.cex` format is <https://github.com/ci
 
 By visiting that link, you can use the green “Clone or download” button to download all of the available `.cex` files to your computer. The `citedx` page’s README includes short descriptions of each file.
 
-urn:cts:fu:
