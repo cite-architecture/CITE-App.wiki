@@ -6,6 +6,8 @@ CITE-App can display both static and dynamic (“zooming”) images identified b
 
 Below are some notes on how to overcome these restrictions, for some browsers, on some operating systems.
 
+**NOTE: These restrictions exist for good reasons. You are risking the security of your computer by overriding them. We think that overriding these restrictions for the sole and specific purpose of using CITE App locally is relatively safe, but DO THIS AT YOUR OWN RISK.**
+
 ## MacOS
 
 ### Google Chrome
