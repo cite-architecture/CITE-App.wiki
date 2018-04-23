@@ -38,7 +38,7 @@ Safari should now work with both remote and local images.
 
 Create a new shortcut to Chrome on your desktop, right click it, and set the "Target" field to the following:
 
-    "C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --disable-web-security --user-data-dir="c:/chromedev"
+    "C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --disable-web-security --allow-file-access-from-files --user-data-dir="c:/chromedev"
 
 
  
